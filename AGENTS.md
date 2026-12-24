@@ -20,6 +20,7 @@ It is plain HTML, CSS and JavaScript on GitHub Pages. **There is no build step, 
 | `assets/content.js` | every editable word with its original text (`defaults`), and how it is placed on the page (`build`, `page`) |
 | `assets/backend.js` | loads the published words, sends the contact form |
 | `assets/site.js` | slides, menu, Amazon and project pictures, contact popup, preview mode |
+| `assets/start.js` | keeps the first screen dark until the film is ready |
 | `assets/film.js`, `assets/data.js` | the three intro films and their data |
 | `assets/visits.js` | anonymous daily counts |
 | `assets/site.css` | all styles of the public page |

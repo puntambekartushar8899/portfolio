@@ -172,7 +172,7 @@ relayout(); addEventListener('resize', relayout); window.SITE_LOADED.catch(() =>
 
 // A turn of the mouse wheel or an arrow key moves exactly one slide. Touch uses the browser's own snapping.
 {
-  let busy = 0, seen = 0, size = 0;
+  let moved = -1e4, seen = 0, rolling = false, key = -1e4; const last = [], mean = a => a.reduce((x, y) => x + y, 0) / a.length;
   const go = dir => {
     const top = document.querySelector('.top').offsetHeight, all = [...document.querySelectorAll('#top,.slide')], y = all.map(e => e.getBoundingClientRect().top - (e.id === 'top' ? Math.min(top, e.getBoundingClientRect().top + scrollY) : top));
     let i = 0; y.forEach((v, k) => { if (Math.abs(v) < Math.abs(y[i])) i = k; });
@@ -182,14 +182,17 @@ relayout(); addEventListener('resize', relayout); window.SITE_LOADED.catch(() =>
   };
   addEventListener('wheel', e => {
     if (e.ctrlKey || document.querySelector('dialog[open]') || Math.abs(e.deltaX) > Math.abs(e.deltaY) || !e.deltaY) return;
-    const now = performance.now(), d = Math.abs(e.deltaY), again = now - seen > 140 || d > size * 1.6 + 4; seen = now; size = d; // ignores the tail of a trackpad swipe
-    if (now < busy || !again) { e.preventDefault(); return; }
-    if (go(Math.sign(e.deltaY))) { e.preventDefault(); busy = now + 650; }
+    // One turn or swipe is one slide, however long it rolls on. The next one counts after a short pause, or when a new swipe is clearly stronger than the fading end of the last.
+    const now = performance.now(), quiet = now - seen > 260; seen = now; if (quiet) last.length = 0; last.push(Math.abs(e.deltaY)); if (last.length > 24) last.shift();
+    const fresh = quiet || (last.length > 15 && mean(last.slice(-3)) > 25 && mean(last.slice(-3)) > mean(last.slice(-15, -3)) * 2.2);
+    if (now - moved < 750 || (!fresh && now - moved < 6000 && rolling)) { e.preventDefault(); return; }
+    rolling = go(Math.sign(e.deltaY)); if (rolling) { e.preventDefault(); moved = now; last.length = 0; }
   }, { passive: false });
   addEventListener('keydown', e => {
     if (e.altKey || e.ctrlKey || e.metaKey || document.querySelector('dialog[open]') || e.target.closest?.('input,textarea,select')) return;
     const dir = { ArrowDown: 1, PageDown: 1, ArrowUp: -1, PageUp: -1, ' ': e.shiftKey ? -1 : 1 }[e.key]; if (!dir || (e.key === ' ' && e.target.closest?.('button,a'))) return;
-    if (go(dir)) e.preventDefault();
+    if (performance.now() - key < 450) { e.preventDefault(); return; }
+    if (go(dir)) { e.preventDefault(); key = performance.now(); }
   });
 }
 
