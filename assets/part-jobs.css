@@ -1,0 +1,8 @@
+/* Applications */
+.jobs{display:grid;gap:20px}.sift{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}.sift .look{flex:0 1 300px}
+.job{display:grid;gap:2px;width:100%;min-height:56px;padding:13px 18px;text-align:left;background:none;border:0;overflow-wrap:anywhere}.job:hover{background:var(--mist)}.job[aria-current]{background:var(--mist);box-shadow:inset 4px 0 0 var(--gold)}
+.job .top,.job .nx{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 14px}.job .top b{font-weight:700}.job .day{font-weight:600}.late{color:var(--red);font-weight:700}.pad .job{padding-inline:10px}
+.st-saved{background:var(--pale);box-shadow:inset 0 0 0 1px var(--soft)}.st-applied{background:var(--mist);box-shadow:inset 0 0 0 1px var(--blue)}.st-interview{background:var(--gold)}.st-offer{background:var(--navy);color:#fff}.st-closed{background:#fff;color:var(--soft);box-shadow:inset 0 0 0 1px var(--rule)}
+.jobs .read h2{overflow-wrap:anywhere}.jobs .advert{display:inline-flex;align-items:center;min-height:44px;font-weight:600}.jobs .lab{display:flex;justify-content:space-between;font-weight:700;margin-bottom:5px}.jobs .read .tab{padding:0 14px}.jobs .ask{margin:0 0 16px;box-shadow:inset 4px 0 0 var(--gold)}.jobs .ask .acts{margin-top:8px}
+@media(max-width:899px){.jobs.open .sift,.jobs.open .head .acts,.jobs.open .lede{display:none}.sift .look{flex:1 1 100%;max-width:none}}
+@media(max-width:560px){.jobs .head .acts,.jobs .head .btn{width:100%}.jobs .head .btn.main{order:-1}}

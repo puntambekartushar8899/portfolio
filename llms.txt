@@ -1,0 +1,45 @@
+# Tushar Puntambekar
+
+> Data analyst in Dublin, Ireland. Over three years at Amazon as a Data Associate, ML / AI-Data, and an MSc in Data Analytics with First Class Honours from National College of Ireland. He turns complex data into clear business decisions, using SQL, Python, Power BI and PySpark.
+
+Full name: Tushar Naresh Puntambekar.
+
+## Contact
+
+- [Website](https://www.tusharco.com/)
+- [CV (PDF)](https://www.tusharco.com/assets/Tushar-Puntambekar-Data-Analyst-CV.pdf)
+- [LinkedIn](https://www.linkedin.com/in/tushar-puntambekar-41b312200)
+- [GitHub](https://github.com/puntambekartushar8899)
+- Email: puntambekartushar@gmail.com
+
+## Experience
+
+Amazon, Data Associate, ML / AI-Data, February 2022 to July 2025. Teams: Rufus and Alexa Shopping.
+
+- Analysed shopping data with SQL and Python every day.
+- Automated the reports, replacing manual reporting with one trusted source of numbers.
+- Traced data and model problems to their root cause and fixed them before production.
+- Scoped and finished the work with business and technical colleagues.
+
+## Projects
+
+- [Marketing mix model](https://github.com/puntambekartushar8899/mmm-channel-effectiveness): the best marketing channel earned €1.87 for every €1 spent, the weakest €1.13. It uses Google's simulated demo data, not a real company's. Python, Google Meridian, Streamlit.
+- [Customer segmentation, MSc thesis](https://github.com/puntambekartushar8899/customer-behavioural-volatility-segmentation): grouped 4,338 online shoppers by how much and how regularly they buy. 45% of the shoppers bring in 84% of the money. Python, scikit-learn, Streamlit.
+- [European supply chain](https://github.com/puntambekartushar8899/european-supply-chain-intelligence): checked about 176,000 official records from 2016 to 2025. Germany's road freight with the EU fell by a fifth. PySpark, Databricks, SQL, Power BI.
+
+## Education
+
+- MSc in Data Analytics, First Class Honours. National College of Ireland, Dublin, 2025 to 2026. Elected Class Representative.
+- Master of Computer Applications, First Class with Distinction, CGPA 8.03. Savitribai Phule Pune University, India, 2021 to 2023.
+- Bachelor of Business Administration, Computer Applications, First Class with Distinction. Savitribai Phule Pune University, India, 2017 to 2020.
+
+## Skills
+
+- Data: SQL, Python, PySpark, Databricks, data quality checks, root-cause analysis
+- Reporting: Power BI, DAX, Streamlit, BI reporting, report automation
+- Analysis: statistics, machine learning, deep learning, Bayesian modelling, customer segmentation, ROI and budget modelling
+- Languages: English and Hindi (fluent), Marathi (native), German (A1)
+
+## Looking for
+
+Data analyst roles in Ireland. The contact form on the website takes job opportunities, project enquiries and general enquiries.
